@@ -1,0 +1,28 @@
+# --- Secrets (JANGAN PERNAH commit) ---
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+*.crt
+ansible/.vault_pass
+ansible/vault_pass.txt
+
+# --- Node.js ---
+node_modules/
+npm-debug.log*
+coverage/
+dist/
+
+# --- Data & log lokal ---
+*.log
+logs/
+pgdata/
+*.sqlite
+
+# --- OS & editor ---
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
